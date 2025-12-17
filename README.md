@@ -9,5 +9,9 @@ Features:
 - Skeleton visualization
 - No ML training or AI decision-making
 
+
+Install the dependencies:
+pip install -r requirements.txt
+
 Run:
 streamlit run app.py
